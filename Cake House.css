@@ -1,0 +1,141 @@
+
+
+
+.navbar-text{
+    margin-left: 800px;
+    text-align: right;
+}
+
+.container-fluid>a{
+    margin-left: 100px;
+    font-size: 40px;   
+    font-family: sans;
+    font-weight: 900 
+}
+
+.banner{
+    background-image: url(images/banner.png);
+    height: 80ch;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: end;
+}
+
+.banner-text{
+    padding: 100px;
+    padding-right: 300px;
+
+}
+
+.banner-text h1{
+    font-family:cursive;
+    font-size: 80px;
+    color: whitesmoke;
+}
+
+.banner-text h2{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: whitesmoke;
+    font-size: 50px;
+}
+
+.banner-text button{
+    background-color: rgb(173, 0, 0);
+    border: 0;
+    color: whitesmoke;
+    height: 40px;
+    width: 130px;
+}
+
+.cakes-section{
+    text-align: center;
+    background-color: rgb(232, 225, 215);
+
+
+}
+.cakes-section h3{
+    padding: 40px;
+}
+
+.container-section{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+
+}
+
+.card-1{
+    width: 200px;
+    background-color: rgb(177, 174, 175);
+    margin: 10px;
+}
+
+.card-1 img{
+    width: 200px;
+    height: 300px;
+}
+
+.card-2 img{
+    width: 200px;
+    height: 200px;
+}
+
+.card-2{
+    margin: 10px;
+}
+
+.card-3{
+    width: 200px;
+    height: 200PX;
+    background-color: white;
+    color: white;
+    /* padding: 20px; */
+}
+
+.card-3-text{
+    background-color:rgb(156, 0, 0) ;
+}
+.card-3 button{
+    height: 50px;
+    width: 200px;
+    border: 0;
+
+}
+
+.card-3 p{
+    padding: 30px;
+    padding-top: 40px;
+}
+
+.card-button-1{
+    color: white;
+    background-color:rgb(156, 0, 0) ;
+    
+
+}
+
+.card-button-2{
+    background-color: white;
+    color: black;
+}
+
+.footer-section{
+    display: flex;
+    padding: 20px;
+    justify-content: space-evenly;
+}
+
+.footer-section div{
+    padding: 10px;
+border-left: 2px solid gray;
+}
+
+.footer-section button{
+    background-color:rgb(156, 0, 0)  ;
+    color: white;
+    border: 0;
+    height: 40px;
+    width: 150px;
+}
